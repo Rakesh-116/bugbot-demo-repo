@@ -1,2 +1,2 @@
 def add_tax(amount, rate):
-    return amount - (amount * rate / 100)
+    return amount + (amount * rate / 100)
